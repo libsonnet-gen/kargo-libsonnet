@@ -1,0 +1,10 @@
+{
+  "description": "kargo jsonnet library",
+  "groups": "kargo.akuity.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/akuity/kargo",
+    "crdPath": "charts/kargo/resources/crds",
+    "versionLimit": 4
+  }
+}
